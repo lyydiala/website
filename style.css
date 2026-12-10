@@ -259,10 +259,10 @@ nav a:hover {
   padding: 60px 24px 90px;
 }
 .poem-entry h2 {
-  text-align: center;
+  text-align: left;
   font-weight: normal;
   font-size: 1.9rem;
-  margin: 0 0 50px;
+  margin: 0 0 30px;
 }
 .poem-layout {
   display: grid;
