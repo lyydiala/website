@@ -212,7 +212,34 @@ nav a:hover {
   font-size: 1.05rem;
   line-height: 1.7;
 }
+/* Tagline under the name */
+.hero-text {
+  text-align: center;
+  color: #fff;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.5);
+  padding: 0 20px;
+}
+.hero-text h1 { margin-bottom: 14px; }
+.roles {
+  font-size: 1.25rem;
+  letter-spacing: 0.04em;
+  margin: 0 0 14px;
+}
+.roles { margin-bottom: 0; }
+
+/* Research details between the hero and the portrait */
+.research {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #444;
+  margin: 0;
+}
+
 @media (max-width: 600px) {
+  .roles { font-size: 1.05rem; }
+  .roles span { display: block; }
+  .roles .dot { display: none; }
+  .research { font-size: 0.92rem; }
   .bio { flex-direction: column; text-align: center; }
   .hero h1 { font-size: 2.4rem; }
 }
